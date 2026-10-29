@@ -12,7 +12,7 @@ from pathlib import Path
 from recipe_index import CATEGORIES, component_category
 
 ROOT = Path(__file__).resolve().parent.parent
-MOD_ITEMS = ROOT / "sharedConstants/src/main/java/xyz/samiker/pointblank_recipe/item/ModItems.java"
+MOD_ITEMS = ROOT / "common/src/main/java/xyz/samiker/pointblank_recipe/item/ModItems.java"
 TAGS = ROOT / "shared_resources/data/pointblank_recipe/tags/item/parts"
 # Raw materials are not weapon parts; copper nuggets already have c:nuggets/copper.
 SKIPPED = {"material"}

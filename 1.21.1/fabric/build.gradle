@@ -10,7 +10,7 @@ base {
 sourceSets {
     main {
         java {
-            srcDirs += ['../../sharedConstants/src/main/java']
+            srcDirs += ['../../common/src/main/java']
         }
         resources {
             srcDirs += ['src/main/resources']

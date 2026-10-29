@@ -2,3 +2,46 @@ allprojects {
     group = project.maven_group
     version = project.mod_version
 }
+// TODO: it trying upload mods EACH build (or each task. idk). solution
+// solution: create task "publish"
+//subprojects {
+//    if (project.name == "fabric" || project.name == "neoforge") {
+//        apply plugin: "me.modmuss50.mod-publish-plugin"
+//
+//        def mcVersion = project.parent.name
+//        def loaderName = project.name
+//
+//        publishMods {
+//            file = tasks.named("remapJar").flatMap { it.archiveFile }
+//            changelog = rootProject.file("CHANGELOG.md").text
+//            version = "${project.version}+mc${mcVersion}"
+//            type = STABLE
+//
+//            modLoaders.add(loaderName)
+//
+//            curseforge {
+//                accessToken = providers.gradleProperty("curseforge_token")
+//                projectId = "1016608"
+//
+//                minecraftVersions.add(mcVersion)
+//
+//                if (loaderName == "fabric") {
+//                    requires("fabric-api")
+//                }
+//                requires("vics-point-blank")
+//            }
+//
+//            modrinth {
+//                accessToken = providers.gradleProperty("modrinth_token")
+//                projectId = "dnFDmCeB"
+//
+//                minecraftVersions.add(mcVersion)
+//
+//                if (loaderName == "fabric") {
+//                    requires("fabric-api")
+//                }
+//                requires("vics-point-blank")
+//            }
+//        }
+//    }
+//}
