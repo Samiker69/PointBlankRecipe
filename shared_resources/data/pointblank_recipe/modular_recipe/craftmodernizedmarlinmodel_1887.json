@@ -12,7 +12,10 @@
       "item": "pointblank_recipe:shotgunbarrel"
     },
     "frame": {
-      "item": "pointblank_recipe:frameofshotgun"
+      "item": "pointblank_recipe:frameoflevershotgun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechleveraction"
     },
     "stock": {
       "item": "pointblank_recipe:buttofshotggun"

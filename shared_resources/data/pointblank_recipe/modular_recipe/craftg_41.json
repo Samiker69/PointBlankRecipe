@@ -12,13 +12,16 @@
       "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
-      "item": "pointblank_recipe:frameoftherifle"
-    },
-    "stock": {
-      "item": "pointblank_recipe:ironbutt"
+      "item": "pointblank_recipe:frameofg3"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechrollerdelayed"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockfolding"
     }
   },
   "result": {

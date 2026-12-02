@@ -8,8 +8,14 @@
   ],
   "template": "pointblank_recipe:unique",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:shotgunbarrel"
+    },
     "frame": {
       "item": "pointblank_recipe:frameofobrez"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechbreakaction"
     }
   },
   "result": {

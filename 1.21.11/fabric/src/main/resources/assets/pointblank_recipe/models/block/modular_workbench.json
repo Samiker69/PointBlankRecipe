@@ -3,7 +3,7 @@
   "texture_size": [128, 128],
   "textures": {
     "0": "pointblank_recipe:block/modular_workbench",
-    "particle": "modular_workbench"
+    "particle": "pointblank_recipe:block/modular_workbench"
   },
   "elements": [
     {

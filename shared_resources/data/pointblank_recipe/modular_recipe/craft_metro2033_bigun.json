@@ -8,8 +8,17 @@
   ],
   "template": "pointblank_recipe:unique",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:gunpoint"
+    },
     "frame": {
       "item": "pointblank_recipe:frameofbigun"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:gunmagazine"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     },
     "stock": {
       "item": "pointblank_recipe:buttofsubmachinegun"

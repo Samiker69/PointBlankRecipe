@@ -8,17 +8,23 @@
   ],
   "template": "pointblank_recipe:sniper",
   "parts": {
-    "sight": {
-      "item": "pointblank_recipe:snipescope"
-    },
     "barrel": {
-      "item": "pointblank_recipe:muzzleofsniperrifle"
+      "item": "pointblank_recipe:barrelmatch"
     },
     "frame": {
-      "item": "pointblank_recipe:frameofsniperifle"
+      "item": "pointblank_recipe:frameofsemiautosniper"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesniper10"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeprism"
     },
     "stock": {
-      "item": "pointblank_recipe:ironbutt"
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

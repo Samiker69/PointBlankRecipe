@@ -8,11 +8,17 @@
   ],
   "template": "pointblank_recipe:pistol",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:barrelthreadedpistol"
+    },
     "frame": {
-      "item": "pointblank_recipe:theframeofthegun"
+      "item": "pointblank_recipe:frameofpolymerpistol"
     },
     "magazine": {
       "item": "pointblank_recipe:gunmagazine"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     }
   },
   "result": {

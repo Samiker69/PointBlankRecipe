@@ -9,13 +9,16 @@
   "template": "pointblank_recipe:rifle",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifleup"
+      "item": "pointblank_recipe:barrelheavy"
     },
     "frame": {
       "item": "pointblank_recipe:frameoftherifle"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
     },
     "stock": {
       "item": "pointblank_recipe:theriflebutt"
@@ -23,6 +26,6 @@
   },
   "result": {
     "count": 1,
-    "id": "pointbank:rpk"
+    "id": "pointblank:rpk"
   }
 }

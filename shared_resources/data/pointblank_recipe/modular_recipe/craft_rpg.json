@@ -13,6 +13,9 @@
     },
     "grip": {
       "item": "pointblank_recipe:handlerifle"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
     }
   },
   "result": {

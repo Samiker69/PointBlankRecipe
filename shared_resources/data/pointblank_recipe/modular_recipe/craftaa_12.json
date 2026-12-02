@@ -9,16 +9,16 @@
   "template": "pointblank_recipe:shotgun",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifle"
+      "item": "pointblank_recipe:shotgunbarrel"
+    },
+    "frame": {
+      "item": "pointblank_recipe:frameofsemiautoshotgun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechblowback"
     },
     "sight": {
       "item": "pointblank_recipe:scopeforrifle"
-    },
-    "frame": {
-      "item": "pointblank_recipe:frameofshotgun"
-    },
-    "mechanism": {
-      "item": "pointblank_recipe:shotgunreloader"
     }
   },
   "result": {

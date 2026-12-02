@@ -13,6 +13,15 @@
     },
     "frame": {
       "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    },
+    "sight": {
+      "item": "pointblank_recipe:snipescope"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

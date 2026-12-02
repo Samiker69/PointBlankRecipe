@@ -8,11 +8,17 @@
   ],
   "template": "pointblank_recipe:unique",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
     "frame": {
       "item": "pointblank_recipe:frameof2012"
     },
     "magazine": {
       "item": "pointblank_recipe:riflemagazine"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
     }
   },
   "result": {

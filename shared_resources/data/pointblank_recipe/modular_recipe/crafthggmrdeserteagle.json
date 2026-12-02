@@ -8,11 +8,20 @@
   ],
   "template": "pointblank_recipe:pistol",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:barrelbigbore"
+    },
     "frame": {
-      "item": "pointblank_recipe:theframeofthegun"
+      "item": "pointblank_recipe:frameoflargepistol"
     },
     "magazine": {
-      "item": "pointblank_recipe:gunmagazine"
+      "item": "pointblank_recipe:magazine50pistol"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:collimatorscope"
     }
   },
   "result": {

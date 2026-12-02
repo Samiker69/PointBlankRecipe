@@ -9,19 +9,22 @@
   "template": "pointblank_recipe:sniper",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:muzzleofsniperrifle"
-    },
-    "sight": {
-      "item": "pointblank_recipe:snipescope"
+      "item": "pointblank_recipe:barrelmatch"
     },
     "frame": {
       "item": "pointblank_recipe:frameofsniperifle"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinesniper10"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechdirectimpingement"
+    },
+    "sight": {
+      "item": "pointblank_recipe:snipescope"
     },
     "stock": {
-      "item": "pointblank_recipe:buttofshotggun"
+      "item": "pointblank_recipe:stockchassis"
     }
   },
   "result": {

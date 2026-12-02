@@ -9,16 +9,22 @@
   "template": "pointblank_recipe:rifle",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifle"
+      "item": "pointblank_recipe:thebarreloftherifleup"
     },
     "frame": {
       "item": "pointblank_recipe:frameoftherifle"
     },
-    "stock": {
-      "item": "pointblank_recipe:theriflebutt"
-    },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:collimatorscope"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockskeleton"
     }
   },
   "result": {

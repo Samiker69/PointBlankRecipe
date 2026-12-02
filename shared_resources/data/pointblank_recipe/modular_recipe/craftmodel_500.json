@@ -13,6 +13,12 @@
     },
     "frame": {
       "item": "pointblank_recipe:frameofshotgun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:shotgunreloader"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockskeleton"
     }
   },
   "result": {

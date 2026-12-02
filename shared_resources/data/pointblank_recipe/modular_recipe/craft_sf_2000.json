@@ -9,13 +9,19 @@
   "template": "pointblank_recipe:smg",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:gunpoint"
+      "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
-      "item": "pointblank_recipe:framep90"
+      "item": "pointblank_recipe:frameofbullpup"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripvertical"
     },
     "magazine": {
-      "item": "pointblank_recipe:magazineofsubmachinegun"
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockbullpup"
     }
   },
   "result": {

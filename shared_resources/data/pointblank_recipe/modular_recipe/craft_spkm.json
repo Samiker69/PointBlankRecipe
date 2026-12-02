@@ -9,16 +9,19 @@
   "template": "pointblank_recipe:machinegun",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifleup"
+      "item": "pointblank_recipe:barrelheavy"
     },
     "frame": {
       "item": "pointblank_recipe:framemktype"
     },
-    "stock": {
-      "item": "pointblank_recipe:buttofshotggun"
+    "grip": {
+      "item": "pointblank_recipe:gripangled"
     },
     "magazine": {
       "item": "pointblank_recipe:magazineformachinegun"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttofshotggun"
     }
   },
   "result": {

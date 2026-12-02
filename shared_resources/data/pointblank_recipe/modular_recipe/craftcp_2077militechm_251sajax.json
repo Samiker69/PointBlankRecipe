@@ -8,17 +8,20 @@
   ],
   "template": "pointblank_recipe:rifle",
   "parts": {
-    "sight": {
-      "item": "pointblank_recipe:collimatorscope"
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
-      "item": "pointblank_recipe:frameoftherifle"
-    },
-    "special": {
-      "item": "pointblank_recipe:energycube"
+      "item": "pointblank_recipe:framem4a1type"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechdirectimpingement"
+    },
+    "sight": {
+      "item": "pointblank_recipe:collimatorscope"
     },
     "stock": {
       "item": "pointblank_recipe:ironbutt"

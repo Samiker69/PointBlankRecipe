@@ -8,8 +8,17 @@
   ],
   "template": "pointblank_recipe:unique",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:shotgunbarrel"
+    },
     "frame": {
       "item": "pointblank_recipe:frameofmedved"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazineformachinegun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechblowback"
     }
   },
   "result": {

@@ -10,6 +10,9 @@
   "parts": {
     "frame": {
       "item": "pointblank_recipe:framecyberpunkgun"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeprism"
     }
   },
   "result": {

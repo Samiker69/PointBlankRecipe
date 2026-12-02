@@ -11,11 +11,17 @@
     "barrel": {
       "item": "pointblank_recipe:thebarreloftherifle"
     },
-    "mechanism": {
-      "item": "pointblank_recipe:sniperrifleloadingmechanism"
-    },
     "frame": {
-      "item": "pointblank_recipe:sniperriflebillettrauma"
+      "item": "pointblank_recipe:frameofsubmachinegun"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesmg40"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechblowback"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

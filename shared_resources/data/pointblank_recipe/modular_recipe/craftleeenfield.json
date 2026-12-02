@@ -8,11 +8,20 @@
   ],
   "template": "pointblank_recipe:sniper",
   "parts": {
-    "muzzle_device": {
-      "item": "pointblank_recipe:rifleflamearrester"
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
       "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    },
+    "muzzle_device": {
+      "item": "pointblank_recipe:rifleflamearrester"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockskeleton"
     }
   },
   "result": {

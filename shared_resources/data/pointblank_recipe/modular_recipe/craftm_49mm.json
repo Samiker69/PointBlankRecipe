@@ -9,13 +9,16 @@
   "template": "pointblank_recipe:rifle",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifle"
+      "item": "pointblank_recipe:barrelcarbine"
     },
     "frame": {
       "item": "pointblank_recipe:framem4a1type"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinesmg40"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechblowback"
     },
     "stock": {
       "item": "pointblank_recipe:buttform4a1type"

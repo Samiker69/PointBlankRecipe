@@ -8,14 +8,14 @@
   ],
   "template": "pointblank_recipe:launcher",
   "parts": {
-    "mechanism": {
-      "item": "pointblank_recipe:autoguidancemodule"
-    },
     "frame": {
       "item": "pointblank_recipe:frameofat4"
     },
     "grip": {
       "item": "pointblank_recipe:handlerifle"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:autoguidancemodule"
     }
   },
   "result": {

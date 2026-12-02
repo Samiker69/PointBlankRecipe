@@ -12,7 +12,7 @@
   },
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:gunpoint"
+      "item": "pointblank_recipe:barrelintegralsuppressed"
     }
   },
   "result": {

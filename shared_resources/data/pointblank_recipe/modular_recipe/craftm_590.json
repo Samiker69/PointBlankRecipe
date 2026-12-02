@@ -14,11 +14,11 @@
     "frame": {
       "item": "pointblank_recipe:frameofshotgun"
     },
-    "stock": {
-      "item": "pointblank_recipe:buttofshotggun"
-    },
     "mechanism": {
       "item": "pointblank_recipe:shotgunreloader"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttofshotggun"
     }
   },
   "result": {

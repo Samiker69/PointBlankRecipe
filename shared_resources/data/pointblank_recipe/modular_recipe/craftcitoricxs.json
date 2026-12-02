@@ -12,13 +12,13 @@
       "item": "pointblank_recipe:shotgunbarrel"
     },
     "frame": {
-      "item": "pointblank_recipe:frameofshotgun"
+      "item": "pointblank_recipe:frameofbreakshotgun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechbreakaction"
     },
     "stock": {
       "item": "pointblank_recipe:theriflebutt"
-    },
-    "mechanism": {
-      "item": "pointblank_recipe:shotgunreloader"
     }
   },
   "result": {

@@ -12,10 +12,13 @@
       "item": "pointblank_recipe:shotgunbarrel"
     },
     "frame": {
-      "item": "pointblank_recipe:frameofshotgun"
+      "item": "pointblank_recipe:frameofsemiautoshotgun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:shotgunreloaderbrum"
     },
     "stock": {
-      "item": "pointblank_recipe:buttofshotggun"
+      "item": "pointblank_recipe:stockbullpup"
     }
   },
   "result": {

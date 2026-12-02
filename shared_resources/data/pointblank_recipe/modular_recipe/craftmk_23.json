@@ -9,13 +9,16 @@
   "template": "pointblank_recipe:pistol",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:gunpoint"
+      "item": "pointblank_recipe:barrelthreadedpistol"
     },
     "frame": {
-      "item": "pointblank_recipe:theframeofthegun"
+      "item": "pointblank_recipe:frameoflargepistol"
     },
     "magazine": {
-      "item": "pointblank_recipe:gunmagazine"
+      "item": "pointblank_recipe:magazine45pistol"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     }
   },
   "result": {

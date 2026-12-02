@@ -9,13 +9,22 @@
   "template": "pointblank_recipe:rifle",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifle"
+      "item": "pointblank_recipe:barrelmatch"
     },
     "frame": {
-      "item": "pointblank_recipe:framem4a1type"
+      "item": "pointblank_recipe:frameofsemiautosniper"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesniper10"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:collimatorscope"
     },
     "stock": {
-      "item": "pointblank_recipe:buttform4a1type"
+      "item": "pointblank_recipe:stockchassis"
     }
   },
   "result": {

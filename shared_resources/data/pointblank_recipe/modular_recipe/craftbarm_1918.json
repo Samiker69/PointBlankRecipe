@@ -15,7 +15,13 @@
       "item": "pointblank_recipe:sniperriflebillettrauma"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinebattle20"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

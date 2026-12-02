@@ -8,14 +8,20 @@
   ],
   "template": "pointblank_recipe:rifle",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:barrelcarbine"
+    },
     "frame": {
       "item": "pointblank_recipe:frameoftherifle"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
     },
     "stock": {
-      "item": "pointblank_recipe:buttump"
+      "item": "pointblank_recipe:ironbutt"
     }
   },
   "result": {

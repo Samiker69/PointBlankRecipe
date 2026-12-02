@@ -8,17 +8,23 @@
   ],
   "template": "pointblank_recipe:rifle",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
+    "frame": {
+      "item": "pointblank_recipe:frameofmodularrifle"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
     "muzzle_device": {
       "item": "pointblank_recipe:silencerforrifle"
     },
-    "frame": {
-      "item": "pointblank_recipe:framem4a1type"
-    },
     "stock": {
-      "item": "pointblank_recipe:buttform4a1type"
-    },
-    "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:stockfolding"
     }
   },
   "result": {

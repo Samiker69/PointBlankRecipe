@@ -1,6 +1,14 @@
 {
   "replace": false,
   "values": [
+    "pointblank_recipe:barrelbigbore",
+    "pointblank_recipe:barrelcarbine",
+    "pointblank_recipe:barrelcompactpistol",
+    "pointblank_recipe:barrelheavy",
+    "pointblank_recipe:barrelintegralsuppressed",
+    "pointblank_recipe:barrelmatch",
+    "pointblank_recipe:barrelrevolver",
+    "pointblank_recipe:barrelthreadedpistol",
     "pointblank_recipe:gunpoint",
     "pointblank_recipe:muzzleofminigun",
     "pointblank_recipe:muzzleofsniperrifle",

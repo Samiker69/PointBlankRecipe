@@ -11,17 +11,20 @@
     "barrel": {
       "item": "pointblank_recipe:thebarreloftherifle"
     },
-    "sight": {
-      "item": "pointblank_recipe:scopeforrifle"
-    },
     "frame": {
       "item": "pointblank_recipe:frameoftherifle"
     },
+    "magazine": {
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
+    },
     "stock": {
       "item": "pointblank_recipe:ironbutt"
-    },
-    "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
     }
   },
   "result": {

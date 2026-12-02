@@ -11,17 +11,20 @@
     "barrel": {
       "item": "pointblank_recipe:thebarreloftherifle"
     },
-    "grip": {
-      "item": "pointblank_recipe:handlerifle"
-    },
     "frame": {
       "item": "pointblank_recipe:framem4a1type"
     },
-    "stock": {
-      "item": "pointblank_recipe:buttform4a1type"
+    "grip": {
+      "item": "pointblank_recipe:handlerifle"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttform4a1type"
     }
   },
   "result": {

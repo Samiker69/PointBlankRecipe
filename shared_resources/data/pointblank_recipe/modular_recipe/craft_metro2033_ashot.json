@@ -8,11 +8,14 @@
   ],
   "template": "pointblank_recipe:pistol",
   "parts": {
-    "mechanism": {
-      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    "barrel": {
+      "item": "pointblank_recipe:gunpoint"
     },
     "frame": {
       "item": "pointblank_recipe:frameofashot"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechbreakaction"
     }
   },
   "result": {

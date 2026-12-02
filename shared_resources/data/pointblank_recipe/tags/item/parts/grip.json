@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "pointblank_recipe:gripangled",
+    "pointblank_recipe:gripvertical",
     "pointblank_recipe:handleofsubmachinegun",
     "pointblank_recipe:handlerifle"
   ]

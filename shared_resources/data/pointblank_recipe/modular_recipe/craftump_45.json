@@ -8,20 +8,23 @@
   ],
   "template": "pointblank_recipe:smg",
   "parts": {
-    "muzzle_device": {
-      "item": "pointblank_recipe:silencerforrifle"
+    "barrel": {
+      "item": "pointblank_recipe:barrelcompactpistol"
     },
     "frame": {
       "item": "pointblank_recipe:frameofsubmachinegun"
     },
-    "stock": {
-      "item": "pointblank_recipe:buttump"
-    },
     "grip": {
-      "item": "pointblank_recipe:handlerifle"
+      "item": "pointblank_recipe:gripangled"
     },
     "magazine": {
-      "item": "pointblank_recipe:magazineofsubmachinegun"
+      "item": "pointblank_recipe:magazine45pistol"
+    },
+    "muzzle_device": {
+      "item": "pointblank_recipe:silencerforrifle"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttump"
     }
   },
   "result": {

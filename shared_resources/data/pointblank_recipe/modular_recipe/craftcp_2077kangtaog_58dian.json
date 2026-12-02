@@ -8,17 +8,23 @@
   ],
   "template": "pointblank_recipe:smg",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:barrelcarbine"
+    },
     "frame": {
       "item": "pointblank_recipe:frameofsubmachinegun"
-    },
-    "stock": {
-      "item": "pointblank_recipe:buttofsubmachinegun"
     },
     "grip": {
       "item": "pointblank_recipe:handleofsubmachinegun"
     },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesmg40"
+    },
     "special": {
       "item": "pointblank_recipe:energycube"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttofsubmachinegun"
     }
   },
   "result": {

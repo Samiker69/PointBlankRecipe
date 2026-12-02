@@ -15,7 +15,10 @@
       "item": "pointblank_recipe:theframeofthegun"
     },
     "magazine": {
-      "item": "pointblank_recipe:gunmagazine"
+      "item": "pointblank_recipe:magazine45pistol"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     }
   },
   "result": {

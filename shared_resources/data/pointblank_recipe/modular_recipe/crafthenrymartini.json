@@ -8,8 +8,17 @@
   ],
   "template": "pointblank_recipe:sniper",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
     "frame": {
       "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechbreakaction"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

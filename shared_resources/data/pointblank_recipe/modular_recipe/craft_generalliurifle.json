@@ -8,8 +8,20 @@
   ],
   "template": "pointblank_recipe:sniper",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
     "frame": {
-      "item": "pointblank_recipe:frameofsniperifle"
+      "item": "pointblank_recipe:frameofsemiautosniper"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesniper5"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

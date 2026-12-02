@@ -11,11 +11,14 @@
     "barrel": {
       "item": "pointblank_recipe:gunpoint"
     },
+    "frame": {
+      "item": "pointblank_recipe:frameofashot"
+    },
     "magazine": {
       "item": "pointblank_recipe:gunmagazine"
     },
-    "frame": {
-      "item": "pointblank_recipe:frameofashot"
+    "mechanism": {
+      "item": "pointblank_recipe:mechblowback"
     }
   },
   "result": {

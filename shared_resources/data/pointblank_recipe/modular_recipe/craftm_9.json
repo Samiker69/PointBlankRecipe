@@ -16,6 +16,9 @@
     },
     "magazine": {
       "item": "pointblank_recipe:gunmagazine"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     }
   },
   "result": {

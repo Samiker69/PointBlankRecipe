@@ -3,6 +3,8 @@
   "values": [
     "pointblank_recipe:collimatorscope",
     "pointblank_recipe:scopeforrifle",
+    "pointblank_recipe:scopeprism",
+    "pointblank_recipe:scopethermal",
     "pointblank_recipe:snipescope"
   ]
 }

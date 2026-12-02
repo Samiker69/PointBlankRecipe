@@ -8,11 +8,17 @@
   ],
   "template": "pointblank_recipe:pistol",
   "parts": {
-    "mechanism": {
-      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    "barrel": {
+      "item": "pointblank_recipe:barrelrevolver"
     },
     "frame": {
-      "item": "pointblank_recipe:theframeofthegun"
+      "item": "pointblank_recipe:frameofrevolver"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinerevolver"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechrevolver"
     }
   },
   "result": {

@@ -13,6 +13,12 @@
     },
     "frame": {
       "item": "pointblank_recipe:frameoftikar"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:riflemagazine"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
     }
   },
   "result": {

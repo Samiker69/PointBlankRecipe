@@ -10,6 +10,12 @@
   "parts": {
     "frame": {
       "item": "pointblank_recipe:m79"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripangled"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttofshotggun"
     }
   },
   "result": {

@@ -14,8 +14,14 @@
     "frame": {
       "item": "pointblank_recipe:frameoftherifle"
     },
+    "magazine": {
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
     "stock": {
-      "item": "pointblank_recipe:ironbutt"
+      "item": "pointblank_recipe:stockskeleton"
     }
   },
   "result": {

@@ -8,8 +8,20 @@
   ],
   "template": "pointblank_recipe:sniper",
   "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
     "frame": {
-      "item": "pointblank_recipe:frameofsniperifle"
+      "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    },
+    "sight": {
+      "item": "pointblank_recipe:snipescope"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockskeleton"
     }
   },
   "result": {

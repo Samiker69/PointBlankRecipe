@@ -9,13 +9,16 @@
   "template": "pointblank_recipe:smg",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:gunpoint"
-    },
-    "magazine": {
-      "item": "pointblank_recipe:magazineofsubmachinegun"
+      "item": "pointblank_recipe:barrelcompactpistol"
     },
     "frame": {
-      "item": "pointblank_recipe:frameofsubmachinegun"
+      "item": "pointblank_recipe:frameofvector"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripvertical"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinesmg40"
     },
     "stock": {
       "item": "pointblank_recipe:buttforvector"

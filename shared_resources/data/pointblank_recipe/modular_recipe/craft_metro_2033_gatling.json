@@ -11,11 +11,11 @@
     "barrel": {
       "item": "pointblank_recipe:muzzleofminigun"
     },
-    "mechanism": {
-      "item": "pointblank_recipe:sniperrifleloadingmechanism"
-    },
     "magazine": {
       "item": "pointblank_recipe:magazineformachinegun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechrotary"
     }
   },
   "result": {

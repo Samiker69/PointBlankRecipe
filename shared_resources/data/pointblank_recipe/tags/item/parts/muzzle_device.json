@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
+    "pointblank_recipe:muzzlebrake",
+    "pointblank_recipe:muzzlecompensator",
+    "pointblank_recipe:muzzleflashhider",
     "pointblank_recipe:rifleflamearrester",
     "pointblank_recipe:silencerforrifle"
   ]

@@ -9,14 +9,16 @@
   "template": "pointblank_recipe:pistol",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:gunpoint"
+      "item": "pointblank_recipe:barrelcompactpistol"
     },
     "frame": {
-      "item": "pointblank_recipe:theframeofthegun",
-      "count": 2
+      "item": "pointblank_recipe:frameofcompactpistol"
     },
     "magazine": {
-      "item": "pointblank_recipe:gunmagazine"
+      "item": "pointblank_recipe:magazineextended"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortrecoil"
     }
   },
   "result": {

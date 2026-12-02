@@ -8,11 +8,11 @@
   ],
   "template": "pointblank_recipe:cyberpunk",
   "parts": {
-    "sight": {
-      "item": "pointblank_recipe:collimatorscope"
-    },
     "frame": {
       "item": "pointblank_recipe:framecyberpunkgun"
+    },
+    "sight": {
+      "item": "pointblank_recipe:collimatorscope"
     }
   },
   "result": {

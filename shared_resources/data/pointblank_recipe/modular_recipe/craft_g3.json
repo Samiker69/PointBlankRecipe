@@ -9,16 +9,19 @@
   "template": "pointblank_recipe:rifle",
   "parts": {
     "barrel": {
-      "item": "pointblank_recipe:thebarreloftherifle"
+      "item": "pointblank_recipe:thebarreloftherifleup"
     },
     "frame": {
-      "item": "pointblank_recipe:framem4a1type"
+      "item": "pointblank_recipe:frameofg3"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinebattle20"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechrollerdelayed"
     },
     "stock": {
-      "item": "pointblank_recipe:ironbutt"
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

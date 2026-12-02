@@ -8,14 +8,17 @@
   ],
   "template": "pointblank_recipe:launcher",
   "parts": {
-    "sight": {
-      "item": "pointblank_recipe:snipescope"
+    "frame": {
+      "item": "pointblank_recipe:frameofm32mgl"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripangled"
     },
     "mechanism": {
       "item": "pointblank_recipe:shotgunreloaderbrum"
     },
-    "frame": {
-      "item": "pointblank_recipe:frameofm32mgl"
+    "sight": {
+      "item": "pointblank_recipe:snipescope"
     }
   },
   "result": {

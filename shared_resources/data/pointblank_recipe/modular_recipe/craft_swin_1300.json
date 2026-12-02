@@ -16,6 +16,9 @@
     },
     "mechanism": {
       "item": "pointblank_recipe:shotgunreloader"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
     }
   },
   "result": {

@@ -8,11 +8,14 @@
   ],
   "template": "pointblank_recipe:unique",
   "parts": {
-    "muzzle_device": {
-      "item": "pointblank_recipe:rifleflamearrester"
+    "magazine": {
+      "item": "pointblank_recipe:magazineformachinegun"
     },
     "mechanism": {
-      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "muzzle_device": {
+      "item": "pointblank_recipe:rifleflamearrester"
     },
     "stock": {
       "item": "pointblank_recipe:theriflebutt"

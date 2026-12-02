@@ -12,10 +12,13 @@
       "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
-      "item": "pointblank_recipe:sniperriflebillettrauma"
+      "item": "pointblank_recipe:frameofsemiautosniper"
     },
     "magazine": {
-      "item": "pointblank_recipe:riflemagazine"
+      "item": "pointblank_recipe:magazinebattle20"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
     },
     "stock": {
       "item": "pointblank_recipe:theriflebutt"

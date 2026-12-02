@@ -8,11 +8,14 @@
   ],
   "template": "pointblank_recipe:launcher",
   "parts": {
+    "frame": {
+      "item": "pointblank_recipe:frameofat4"
+    },
     "grip": {
       "item": "pointblank_recipe:handlerifle"
     },
-    "frame": {
-      "item": "pointblank_recipe:frameofat4"
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
     }
   },
   "result": {

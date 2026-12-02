@@ -13,6 +13,12 @@
     },
     "frame": {
       "item": "pointblank_recipe:frameofhelsing"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazineformachinegun"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechrotary"
     }
   },
   "result": {

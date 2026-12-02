@@ -12,10 +12,16 @@
       "item": "pointblank_recipe:thebarreloftherifle"
     },
     "frame": {
-      "item": "pointblank_recipe:framemktype"
+      "item": "pointblank_recipe:frameofmagfedlmg"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripvertical"
     },
     "magazine": {
-      "item": "pointblank_recipe:magazineformachinegun"
+      "item": "pointblank_recipe:magazinep90"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttform4a1type"
     }
   },
   "result": {

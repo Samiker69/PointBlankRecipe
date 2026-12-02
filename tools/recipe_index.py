@@ -17,13 +17,15 @@ OUT = ROOT / "docs/modular-crafting"
 CATEGORIES = [
     ("magazine", r"magazine"),
     ("frame", r"frame|billet|^m79$"),
+    ("stock", r"stock|butt"),
+    ("grip", r"grip|handle"),
+    ("sight", r"sight|scope"),
+    # These must precede "barrel": muzzleofsniperrifle/muzzleofminigun are barrels,
+    # while muzzleflashhider/muzzlecompensator/muzzlebrake are muzzle devices.
+    ("muzzle_device", r"flashhider|compensator|^muzzlebrake$|silencer|flamearrester"),
     ("barrel", r"barrel|muzzle|gunpoint"),
-    ("stock", r"butt"),
-    ("grip", r"handle"),
-    ("sight", r"scope"),
-    ("muzzle_device", r"silencer|flamearrester"),
-    ("mechanism", r"mechanism|reloader|guidance"),
-    ("special", r"energycube|basisfortherocket"),
+    ("mechanism", r"^mech|mechanism|reloader|guidance"),
+    ("special", r"energycell|smartlink|tacticalmodule|energycube|basisfortherocket"),
     ("material", r"nugget|ingot"),
 ]
 
