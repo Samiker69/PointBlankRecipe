@@ -10,6 +10,9 @@
   "license": "${mod_license}",
   "icon": "assets/pointblank_recipe/icon.png",
   "environment": "*",
+  "mixins": [
+    "pointblank_recipe.mixins.json"
+  ],
   "entrypoints": {
     "client": [
       "xyz.samiker.pointblank_recipe.client.Pointblank_recipeClient"
