@@ -13,6 +13,9 @@ description='''
 ${mod_description}
 '''
 
+[[mixins]]
+config = "pointblank_recipe.mixins.json"
+
 [[dependencies.pointblank_recipe]]
 modId="neoforge"
 type="required"

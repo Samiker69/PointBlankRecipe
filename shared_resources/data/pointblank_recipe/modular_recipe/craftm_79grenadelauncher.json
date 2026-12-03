@@ -1,0 +1,25 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "base"
+    }
+  ],
+  "template": "pointblank_recipe:launcher",
+  "parts": {
+    "frame": {
+      "item": "pointblank_recipe:m79"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripangled"
+    },
+    "stock": {
+      "item": "pointblank_recipe:buttofshotggun"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:m79_grenade_launcher"
+  }
+}

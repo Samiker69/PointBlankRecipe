@@ -1,0 +1,31 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "metro"
+    }
+  ],
+  "template": "pointblank_recipe:rifle",
+  "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:barrelcarbine"
+    },
+    "frame": {
+      "item": "pointblank_recipe:frameoftherifle"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "stock": {
+      "item": "pointblank_recipe:ironbutt"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:aksu"
+  }
+}

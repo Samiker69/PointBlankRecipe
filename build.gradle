@@ -1,4 +1,67 @@
+plugins {
+    id "me.modmuss50.mod-publish-plugin" version "2.2.1" apply false
+}
+
 allprojects {
     group = project.maven_group
     version = project.mod_version
+}
+
+subprojects {
+    if (project.name == "fabric" || project.name == "neoforge") {
+        apply plugin: "me.modmuss50.mod-publish-plugin"
+
+        def mcVersion = project.parent.name
+        def loaderName = project.name
+
+        def cfToken = providers.gradleProperty("curseforge_token")
+                .orElse(providers.environmentVariable("CURSEFORGE_TOKEN"))
+        def mrToken = providers.gradleProperty("modrinth_token")
+                .orElse(providers.environmentVariable("MODRINTH_TOKEN"))
+
+        def changelogFile = rootProject.layout.projectDirectory.file("CHANGELOG.md")
+        def changelogText = providers.fileContents(changelogFile).asText
+                .orElse("No changelog provided.")
+
+        def allowPublish = providers.gradleProperty("doPublish")
+                .map { it.toBoolean() }
+                .orElse(false)
+
+        publishMods {
+            dryRun = !allowPublish.get() || !cfToken.isPresent() || !mrToken.isPresent()
+
+            file = providers.provider {
+                tasks.findByName("remapJar") ?: tasks.findByName("jar")
+            }.flatMap { it.archiveFile }
+
+            changelog = changelogText
+            version = "${project.version}+mc${mcVersion}"
+            type = STABLE
+            modLoaders.add(loaderName)
+
+            curseforge {
+                accessToken = cfToken
+                projectId = "1016608"
+                minecraftVersions.add(mcVersion)
+                client = true
+                server = true
+
+                if (loaderName == "fabric") {
+                    requires("fabric-api")
+                }
+                requires("vics-point-blank")
+            }
+
+            modrinth {
+                accessToken = mrToken
+                projectId = "dnFDmCeB"
+                minecraftVersions.add(mcVersion)
+
+                if (loaderName == "fabric") {
+                    requires("fabric-api")
+                }
+                requires("vics-point-blank")
+            }
+        }
+    }
 }

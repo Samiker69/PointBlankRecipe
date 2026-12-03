@@ -6,31 +6,34 @@ PointBlank Recipe is a Minecraft mod designed to replace the simple crafting sys
 ## Key Features
 *   **Modular Crafting:** Requires the creation of specific base parts and mechanical components before assembling the final weapon.
 *   **Balanced Progression:** Crafts are designed to reflect the physical complexity and shape of the corresponding weapon model.
-*   **Expansion Support:** Designed to work with various external weapon packs.
-*   **Configuration and Datapacks:** Highly customizable system to disable or modify recipes via configuration files or data packs.
+*   **Expansion Support:** Designed to work with various external weapon packs (but I need to maintain recipes by myself. I want change it later)
+*   **Configuration and Datapacks:** Highly customizable system to disable or modify recipes (including vPB's workbench) via configuration files or data packs. 
 
 ## Configuration and Customization
 
 You can control which recipes are active using two distinct methods, depending on your needs.
 
-### 1. The Config File (Broad Control)
+### 1. Config File
 The configuration file is the quickest way to disable entire categories of content at once. This is ideal if you want to remove specific weapon packs (like S.T.A.L.K.E.R. or Metro 2033) or disable all recipes globally.
 
 *   **File location:** `config/pointblank_recipe.json`
-*   **Behavior:** Changes require a full game or server restart to take effect.
+*   **Behavior:** Changes may require a full game or server restart to take effect. But try `/reload` first!
 
 **Example configuration:**
 ```json
 {
   "disabledModules": [
-    "metro",
-    "base"
-  ]
+    "e.g: base, trauma, metro, stalker, handguns_galore, cyberpunk"
+  ],
+  "modularWorkbench": true,
+  "disabledTemplates": [
+    "e.g: pistol, rifle, sniper, shotgun, machinegun, smg, launcher, cyberpunk, unique, upgrade"
+  ],
+  "disableVPBWorkbench": false
 }
 ```
-*Available default modules: base, trauma, metro, stalker, handguns_galore, cyberpunk, taiwan.*
 
-### 2. Datapacks (Dynamic and Precise Control)
+### 2. Datapacks
 If you require surgical control, such as changing specific ingredients for a single item, deleting individual recipes, or overriding module states dynamically without a restart, use a standard Minecraft datapack.
 
 *   **Structure:** Create a folder in your world's `datapacks` directory (e.g., `your_pack_name/data/pointblank_recipe/pointblank_modules/base.json`).

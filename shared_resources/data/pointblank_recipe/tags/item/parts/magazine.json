@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "pointblank_recipe:framegunmagazine",
+    "pointblank_recipe:frameoftheriflemagazine",
+    "pointblank_recipe:gunmagazine",
+    "pointblank_recipe:horizontalgunmagazine",
+    "pointblank_recipe:magazine45pistol",
+    "pointblank_recipe:magazine50pistol",
+    "pointblank_recipe:magazineak30",
+    "pointblank_recipe:magazinebattle20",
+    "pointblank_recipe:magazinecompactpistol",
+    "pointblank_recipe:magazineextended",
+    "pointblank_recipe:magazineformachinegun",
+    "pointblank_recipe:magazineofsubmachinegun",
+    "pointblank_recipe:magazinep90",
+    "pointblank_recipe:magazinerevolver",
+    "pointblank_recipe:magazinesmg40",
+    "pointblank_recipe:magazinesniper10",
+    "pointblank_recipe:magazinesniper5",
+    "pointblank_recipe:magazinestanag30",
+    "pointblank_recipe:riflemagazine"
+  ]
+}

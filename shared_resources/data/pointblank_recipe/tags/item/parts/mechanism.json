@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "pointblank_recipe:autoguidancemodule",
+    "pointblank_recipe:mechblowback",
+    "pointblank_recipe:mechbreakaction",
+    "pointblank_recipe:mechdirectimpingement",
+    "pointblank_recipe:mechleveraction",
+    "pointblank_recipe:mechlongstroke",
+    "pointblank_recipe:mechrevolver",
+    "pointblank_recipe:mechrollerdelayed",
+    "pointblank_recipe:mechrotary",
+    "pointblank_recipe:mechshortrecoil",
+    "pointblank_recipe:mechshortstroke",
+    "pointblank_recipe:shotgunreloader",
+    "pointblank_recipe:shotgunreloaderbrum",
+    "pointblank_recipe:sniperrifleloadingmechanism",
+    "pointblank_recipe:triggermechanism"
+  ]
+}

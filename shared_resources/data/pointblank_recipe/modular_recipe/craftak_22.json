@@ -1,0 +1,34 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "base"
+    }
+  ],
+  "template": "pointblank_recipe:rifle",
+  "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
+    "frame": {
+      "item": "pointblank_recipe:frameoftherifle"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazineak30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:ak22"
+  }
+}

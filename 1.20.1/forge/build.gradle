@@ -2,8 +2,6 @@ import groovy.json.JsonSlurper
 import groovy.json.JsonOutput
 
 plugins {
-    id 'eclipse'
-    id 'idea'
     id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
 }
 
@@ -21,7 +19,7 @@ def convertedResources = convertedResourcesProvider.get().asFile
 sourceSets {
     main {
         java {
-            srcDirs += ['../../sharedConstants/src/main/java']
+            srcDirs += ['../../common/src/main/java']
         }
         resources {
             srcDirs += ['src/main/resources']

@@ -1,0 +1,34 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "trauma"
+    }
+  ],
+  "template": "pointblank_recipe:sniper",
+  "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifleup"
+    },
+    "frame": {
+      "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinebattle20"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechlongstroke"
+    },
+    "muzzle_device": {
+      "item": "pointblank_recipe:rifleflamearrester"
+    },
+    "stock": {
+      "item": "pointblank_recipe:theriflebutt"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:madsen"
+  }
+}

@@ -10,12 +10,18 @@
   "license": "${mod_license}",
   "icon": "assets/pointblank_recipe/icon.png",
   "environment": "*",
+  "mixins": [
+    "pointblank_recipe.mixins.json"
+  ],
   "entrypoints": {
     "client": [
       "xyz.samiker.pointblank_recipe.client.Pointblank_recipeClient"
     ],
     "main": [
       "xyz.samiker.pointblank_recipe.PointblankRecipe"
+    ],
+    "jei_mod_plugin": [
+      "xyz.samiker.pointblank_recipe.client.jei.ModularJeiPlugin"
     ]
   },
   "depends": {

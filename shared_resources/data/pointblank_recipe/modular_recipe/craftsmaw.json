@@ -1,0 +1,25 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "base"
+    }
+  ],
+  "template": "pointblank_recipe:launcher",
+  "parts": {
+    "frame": {
+      "item": "pointblank_recipe:frameofat4"
+    },
+    "grip": {
+      "item": "pointblank_recipe:handlerifle"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:smaw"
+  }
+}

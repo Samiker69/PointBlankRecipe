@@ -1,0 +1,37 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "base"
+    }
+  ],
+  "template": "pointblank_recipe:rifle",
+  "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifle"
+    },
+    "frame": {
+      "item": "pointblank_recipe:frameofbullpup"
+    },
+    "grip": {
+      "item": "pointblank_recipe:gripvertical"
+    },
+    "magazine": {
+      "item": "pointblank_recipe:magazinestanag30"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:mechshortstroke"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeforrifle"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockbullpup"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:aug"
+  }
+}

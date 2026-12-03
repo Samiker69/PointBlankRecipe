@@ -1,0 +1,31 @@
+{
+  "type": "pointblank_recipe:modular",
+  "fabric:load_conditions": [
+    {
+      "condition": "pointblank_recipe:module_enabled",
+      "module": "trauma"
+    }
+  ],
+  "template": "pointblank_recipe:sniper",
+  "parts": {
+    "barrel": {
+      "item": "pointblank_recipe:thebarreloftherifleup"
+    },
+    "frame": {
+      "item": "pointblank_recipe:sniperriflebillettrauma"
+    },
+    "mechanism": {
+      "item": "pointblank_recipe:sniperrifleloadingmechanism"
+    },
+    "sight": {
+      "item": "pointblank_recipe:scopeprism"
+    },
+    "stock": {
+      "item": "pointblank_recipe:stockskeleton"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pointblank:vetterlivitalim187087"
+  }
+}

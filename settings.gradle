@@ -14,11 +14,15 @@ pluginManagement {
         }
         gradlePluginPortal()
     }
+    plugins {
+        id 'net.neoforged.moddev' version '2.0.148'
+        id 'org.jetbrains.gradle.plugin.idea-ext' version '1.1.9'
+    }
 }
 
 rootProject.name = 'PointBlankRecipe'
 
-include '1.20.1:fabric' // '1.20.1:forge' deprecated. i wont support this crap of ...forge:sob:   please use neoforge instead or contribute to do it works
-include '1.21.1:fabric', '1.21.1:neoforge'
-include '1.21.11:fabric', '1.21.11:neoforge'
-include '26.1.2:fabric', '26.1.2:neoforge'
+include '1.20.1:fabric' // '1.20.1:forge' deprecated. i don't want support this crap of ...forge:sob:   please play on neoforge instead or contribute to do it works
+include '1.21.1:fabric', "1.21.1:neoforge"
+include '1.21.11:fabric', "1.21.11:neoforge"
+include '26.1.2:fabric', "26.1.2:neoforge"
